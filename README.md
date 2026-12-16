@@ -9,36 +9,31 @@
 
 ## High Tide
 
-Open **High Tide** from the home screen. Venty and Peak Pro each have a tab, so you can check one device without losing the connection to the other.
+Open High Tide from the in-game phone to see a 3D model of your device, its battery level, and its current state. The two tabs let you switch between **Venty** and **Peak Pro** while both stay connected.
 
 <p align="center">
-  <a href="media/open-high-tide.gif"><img src="media/open-high-tide.gif" width="31%" alt="Open High Tide from the VIper home screen and switch between the two device tabs"></a>
-  <a href="media/venty.gif"><img src="media/venty.gif" width="31%" alt="Connect Venty, enable controls, confirm heating, then turn the heater off"></a>
-  <a href="media/peak-pro.gif"><img src="media/peak-pro.gif" width="31%" alt="Connect Peak Pro, confirm the Sunset profile, watch the session countdown, then stop"></a>
+  <a href="media/peak-pro.gif"><img src="media/peak-pro.gif" width="380" alt="In the driver's seat, the player confirms a Peak Pro session. The 3D model lights up as the chamber warms and the countdown begins."></a>
 </p>
 <p align="center">
-  <a href="media/open-high-tide.gif">Open High Tide</a> &nbsp; · &nbsp;
-  <a href="media/venty.gif">Venty</a> &nbsp; · &nbsp;
-  <a href="media/peak-pro.gif">Peak Pro</a>
+  <strong>Peak Pro · In-game capture</strong><br>
+  <em>Recorded in single-player with a simulated Peak Pro. Pauses between inputs have been trimmed.</em>
 </p>
 
-*Captured directly from the VIper phone renderer outside the game. Both devices were simulated. The `LIVE` indicator reflects the test connection.*
+### Reading the session
 
-### What the dials show
+- **Peak Pro** shows the selected profile, target, and duration. After confirmation, a ring around the model tracks preheating. The countdown starts when the chamber reaches the target.
+- **Venty** shows the base target and current mode. Once heating starts, the active target and Boost controls appear.
 
-- **Venty** displays the target temperature and time in the current mode. Confirming **Start heating** brings up the active target, Boost, and Superboost.
-- **Peak Pro** displays the chamber temperature during preheating. Once the session starts, the dial becomes a countdown. The chamber reading and target stay visible below it.
-
-Each new connection starts locked. Check the readings against the device before enabling controls. The start prompt defaults to **Cancel**.
+The Windows companion shares device connections across the game and paired iPhone. Check the device readings before starting a session. The start prompt defaults to **Cancel**.
 
 > [!IMPORTANT]
 > **Closing the phone or disconnecting leaves the heater unchanged.** Keep the device in sight. Use **Turn heater off** on Venty or **Stop session** on Peak Pro and check the physical device.
 
 ## Using the phone
 
-Open the in-game phone, then press <kbd>Tab</kbd> or <kbd>Y</kbd> to enter VIper. Use the arrow keys or D-pad to move, <kbd>Enter</kbd> or <kbd>A</kbd> to select, and <kbd>Backspace</kbd> or <kbd>B</kbd> to go back. In High Tide, <kbd>Q</kbd> and <kbd>E</kbd> switch devices.
+Open the in-game phone and switch to [VIper Phone OS](https://github.com/viper-mods/mod-viper-phone-os). Use the arrow keys or D-pad to move between controls. Select the **Peak Pro** or **Venty** tab to change devices.
 
-On iPhone, the paired web app connects to the Windows companion over private Wi-Fi. The game and iPhone use separate Bluetooth sessions. Disconnect a device on one before moving it to the other.
+On iPhone, the paired web app connects to the Windows companion over private Wi-Fi.
 
 <details>
 <summary><strong>More on iPhone · Spotify, Home Assistant, and Frigate</strong></summary>
