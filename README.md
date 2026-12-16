@@ -12,17 +12,22 @@
 Open High Tide from the in-game phone to see a 3D model of your device, its battery level, and its current state. The two tabs let you switch between **Venty** and **Peak Pro** while both stay connected.
 
 <p align="center">
-  <a href="media/peak-pro.gif"><img src="media/peak-pro.gif" width="380" alt="In the driver's seat, the player confirms a Peak Pro session. The 3D model lights up as the chamber warms and the countdown begins."></a>
+  <a href="media/open-high-tide.gif"><img src="media/open-high-tide.gif" width="32%" alt="Select High Tide on the in-game home screen. The 3D Venty comes apart and reassembles above its temperature display."></a>
+  <a href="media/venty.gif"><img src="media/venty.gif" width="32%" alt="Start the Venty heater, watch the model light up and the draw timer appear, then turn it off."></a>
+  <a href="media/peak-pro.gif"><img src="media/peak-pro.gif" width="32%" alt="Confirm a Peak Pro session and watch the 3D model change as preheating gives way to the session countdown."></a>
 </p>
 <p align="center">
-  <strong>Peak Pro · In-game capture</strong><br>
-  <em>Recorded in single-player with a simulated Peak Pro. Pauses between inputs have been trimmed.</em>
+  <a href="media/open-high-tide.gif">Open High Tide</a> &nbsp; · &nbsp;
+  <a href="media/venty.gif">Venty</a> &nbsp; · &nbsp;
+  <a href="media/peak-pro.gif">Peak Pro</a>
 </p>
+
+*Recorded in single-player with simulated devices. The first two clips use scripted navigation within the phone app. Clips are trimmed or sped up for readability. The on-screen `LIVE` label reflects the test connection.*
 
 ### Reading the session
 
 - **Peak Pro** shows the selected profile, target, and duration. After confirmation, a ring around the model tracks preheating. The countdown starts when the chamber reaches the target.
-- **Venty** shows the base target and current mode. Once heating starts, the active target and Boost controls appear.
+- **Venty** shows the base target and current mode. During heating, the 3D model lights up and the dial shows the active target. A timer appears when the device detects a draw.
 
 The Windows companion shares device connections across the game and paired iPhone. Check the device readings before starting a session. The start prompt defaults to **Cancel**.
 
