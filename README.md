@@ -12,17 +12,17 @@
 Open High Tide from the in-game phone to see a 3D model of your device, its battery level, and its current state. The two tabs let you switch between **Venty** and **Peak Pro** while both stay connected.
 
 <p align="center">
-  <a href="media/open-high-tide.gif"><img src="media/open-high-tide.gif" width="32%" alt="Select High Tide on the in-game home screen. The 3D Venty comes apart and reassembles above its temperature display."></a>
+  <a href="media/open-high-tide.gif"><img src="media/open-high-tide.gif" width="32%" alt="The camera moves from the parked car to the phone in hand. High Tide opens and the 3D Venty comes apart and reassembles."></a>
   <a href="media/venty.gif"><img src="media/venty.gif" width="32%" alt="Start the Venty heater, watch the model light up and the draw timer appear, then turn it off."></a>
   <a href="media/peak-pro.gif"><img src="media/peak-pro.gif" width="32%" alt="Confirm a Peak Pro session and watch the 3D model change as preheating gives way to the session countdown."></a>
 </p>
 <p align="center">
-  <a href="media/open-high-tide.gif">Open High Tide</a> &nbsp; · &nbsp;
+  <a href="media/open-high-tide.gif">Phone to High Tide</a> &nbsp; · &nbsp;
   <a href="media/venty.gif">Venty</a> &nbsp; · &nbsp;
   <a href="media/peak-pro.gif">Peak Pro</a>
 </p>
 
-*Recorded in single-player with simulated devices. The first two clips use scripted navigation within the phone app. Clips are trimmed or sped up for readability. The on-screen `LIVE` label reflects the test connection.*
+*Recorded in single-player with simulated devices. The first two clips use scripted navigation inside the phone app. The clips combine takes with pauses trimmed and some actions sped up. The on-screen `LIVE` label reflects the test connection.*
 
 ### Reading the session
 
