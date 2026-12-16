@@ -9,12 +9,12 @@
 
 ## High Tide
 
-Open High Tide from the in-game phone to see a 3D model of your device, its battery level, and its current state. The two tabs let you switch between **Venty** and **Peak Pro** while both stay connected.
+I wanted to be able to pull up the phone in GTA and see what my Venty or Peak Pro is doing without leaving the game. That's what High Tide is for. I can check the temp, see how much time is left on the Peak, or switch between the two without reconnecting either one.
 
 <p align="center">
-  <a href="media/open-high-tide.gif"><img src="media/open-high-tide.gif" width="32%" alt="The camera moves from the parked car to the phone in hand. High Tide opens and the 3D Venty comes apart and reassembles."></a>
-  <a href="media/venty.gif"><img src="media/venty.gif" width="32%" alt="Start the Venty heater, watch the model light up and the draw timer appear, then turn it off."></a>
-  <a href="media/peak-pro.gif"><img src="media/peak-pro.gif" width="32%" alt="Confirm a Peak Pro session and watch the 3D model change as preheating gives way to the session countdown."></a>
+  <a href="media/open-high-tide.gif"><img src="media/open-high-tide.gif" width="32%" alt="High Tide opens on the iPhone web app and switches from the Peak Pro assembly to the labeled Venty model."></a>
+  <a href="media/venty.gif"><img src="media/venty.gif" width="32%" alt="Venty in the web demo moves from idle through heating to ready at 185 °C."></a>
+  <a href="media/peak-pro.gif"><img src="media/peak-pro.gif" width="32%" alt="Peak Pro in the web demo moves from idle through preheating to an active session countdown."></a>
 </p>
 <p align="center">
   <a href="media/open-high-tide.gif">Phone to High Tide</a> &nbsp; · &nbsp;
@@ -22,7 +22,7 @@ Open High Tide from the in-game phone to see a 3D model of your device, its batt
   <a href="media/peak-pro.gif">Peak Pro</a>
 </p>
 
-*Recorded in single-player with simulated devices. The first two clips use scripted navigation inside the phone app. The clips combine takes with pauses trimmed and some actions sped up. The on-screen `LIVE` label reflects the test connection.*
+*I grabbed these GIFs from the web app in demo mode and gave each screen a beat so you can see what changes. The readings are simulated.*
 
 ### Reading the session
 
